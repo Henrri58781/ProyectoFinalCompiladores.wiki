@@ -43,3 +43,5 @@ Muchas gracias visitar esta wiki.
 * [Librerías utilizadas](https://github.com/Henrri58781/ProyectoFinalCompiladores/wiki/Librer%C3%ADas-utilizadas)
 
 * [Pruebas](https://github.com/Henrri58781/ProyectoFinalCompiladores/wiki/Pruebas)
+
+* [Conclusiones](https://github.com/Henrri58781/ProyectoFinalCompiladores/wiki/Conclusiones-de-la-Unidad-de-Aprendizaje)
