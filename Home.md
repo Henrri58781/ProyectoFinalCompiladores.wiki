@@ -41,3 +41,5 @@ Muchas gracias visitar esta wiki.
 * [Home](https://github.com/Henrri58781/ProyectoFinalCompiladores/wiki)
 
 * [Librerías utilizadas](https://github.com/Henrri58781/ProyectoFinalCompiladores/wiki/Librer%C3%ADas-utilizadas)
+
+* [Pruebas](https://github.com/Henrri58781/ProyectoFinalCompiladores/wiki/Pruebas)
